@@ -20,7 +20,7 @@ Once you have the sample program ListDevices working you'll want to take your [f
 ## Project Status
 Project is being developed incrementally on a needs basis. Common D2XX functions have been implemented. The [function index](Function Index) has more detail.
 
-Releases occur infrequently mainly due to the fact the current functionality is sufficient for the authors needs. Things tend to get done when people ask questions. Raising a [ticket](https://sourceforge.net/p/yad2xx/tickets/) is the preferred way for you to ask a question.
+Releases occur infrequently mainly due to the fact the current functionality is sufficient for the authors needs. Things tend to get done when people ask questions. Creating an [issue](https://github.com/aushacker/yad2xx/issues) is the preferred way for you to ask a question.
 
 ### 2.0 - February 2019
 1. Move to Github
@@ -46,4 +46,3 @@ Adds support for serial port operations and EEPROM functions.
 
 ### 0.1 - June 2012
 Initial release.
-
