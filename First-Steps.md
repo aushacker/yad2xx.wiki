@@ -31,6 +31,6 @@ See the ListDevices sample program for a more complete example.
 ## Next Steps
 
 Where you go next depends on your application:
-1. [Asynchronous Serial Port](AsyncSerialSample)
-2. [SPI](SPISample)
-3. [I2C](I2CSample)
+1. [Asynchronous Serial Port](Asynchronous-Serial-Port-Sample)
+2. [SPI](SPI-Sample)
+3. [I2C](I2C-Sample)
