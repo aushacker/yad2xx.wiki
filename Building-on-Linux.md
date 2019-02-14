@@ -1,6 +1,3 @@
-February 14, 2019
-Stephen Davies
-
 Tested on Ubuntu 18.04.1 LTS.
 ## Getting Started
 Before you do anything you need to read [AN220](https://www.ftdichip.com/Support/Documents/AppNotes/AN_220_FTDI_Drivers_Installation_Guide_for_Linux.pdf).
