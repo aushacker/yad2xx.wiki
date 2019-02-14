@@ -1,5 +1,3 @@
-# Binary Installation
-
 This page describes the configuration process for the yad2xx libraries. Basically, where to copy them.
 
 First time developers should simply download (and virus check) the prebuilt binaries. Experienced developers that are building from source will want to perform these tasks after they have run the Maven install script.
