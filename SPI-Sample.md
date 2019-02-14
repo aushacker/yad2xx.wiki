@@ -1,5 +1,3 @@
-# SPI Quickstart
-
     int clockRate = 1000000;
     Device[] devices = FTDIInterface.getDevices();
     
