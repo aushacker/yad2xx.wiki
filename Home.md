@@ -5,8 +5,6 @@ The project has two main  functional areas:
 1. A Java language binding to the FTDI D2XX library functions
 2. A high level API for the MPSSE that simplifies SPI, I2C and JTAG interfaces
 
-[[download_button]]
-
 ## Getting Started
 
 You must install the correct [FTDI D2XX driver](http://www.ftdichip.com/Drivers/D2XX.htm) for your platform. Follow the FTDI instructions to configure your workstation.
@@ -45,4 +43,3 @@ Adds support for serial port operations and EEPROM functions.
 ### 0.1 - June 2012
 Initial release.
 
-[[project_admins]]
