@@ -1,4 +1,3 @@
-# Building yad2xx on Linux
 February 14, 2019
 Stephen Davies
 
