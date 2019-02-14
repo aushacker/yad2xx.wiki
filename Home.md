@@ -9,7 +9,7 @@ The project has two main  functional areas:
 
 You must install the correct [FTDI D2XX driver](http://www.ftdichip.com/Drivers/D2XX.htm) for your platform. Follow the FTDI instructions to configure your workstation.
 
-OS X users need to understand their [device driver options](OS X Device Drivers).
+OS X users need to understand their [device driver options](OS-X-Device-Drivers).
 
 Project configuration and source builds are managed by [Apache Maven](http://maven.apache.org/). Each platform (OS X, Windows) requires two items to be built, a common Java library (.jar) and a platform specific native module (.dll/.jnilib). These are available for download in the [files](https://sourceforge.net/projects/yad2xx/files/) area.
 
