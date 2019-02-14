@@ -22,6 +22,10 @@ Project is being developed incrementally on a needs basis. Common D2XX functions
 
 Releases occur infrequently mainly due to the fact the current functionality is sufficient for the authors needs. Things tend to get done when people ask questions. Raising a [ticket](https://sourceforge.net/p/yad2xx/tickets/) is the preferred way for you to ask a question.
 
+### 2.0 - February 2019
+1. Move to Github
+2. Add Linux support
+
 ### 1.0 - July 2018
 Production ready code. Precompiled binaries are much easier than build from source, Windows especially.
 1. Java 8
