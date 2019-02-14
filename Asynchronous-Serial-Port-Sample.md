@@ -1,4 +1,3 @@
-# Asynchronous Serial Port Sample
 To use your FTDI device as an asynchronous serial port perform the following actions. A complete serial port sample program can be found in the samples. Its name is Simple.
 
     Device[] devices = FTDIInterface.getDevices();
