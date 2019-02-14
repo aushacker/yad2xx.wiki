@@ -13,12 +13,12 @@ OS X users need to understand their [device driver options](OS-X-Device-Drivers)
 
 Project configuration and source builds are managed by [Apache Maven](http://maven.apache.org/). Each platform (OS X, Windows) requires two items to be built, a common Java library (.jar) and a platform specific native module (.dll/.jnilib). These are available for download in the [files](https://sourceforge.net/projects/yad2xx/files/) area.
 
-Building from source on [Windows](BuildWindows), [OS X](BuildOSX) or [Linux](BuildLinux) can be complicated. Inexperienced developers should consider [using the prebuilt binaries](Binary-Installation).
+Building from source on [Windows](Building-on-Windows), [OS X](Building-on-OSX) or [Linux](Building-on-Linux) can be complicated. Inexperienced developers should consider [using the prebuilt binaries](Binary-Installation).
 
-Once you have the sample program ListDevices working you'll want to take your [first steps](FirstSteps).
+Once you have the sample program ListDevices working you'll want to take your [first steps](First-Steps).
 
 ## Project Status
-Project is being developed incrementally on a needs basis. Common D2XX functions have been implemented. The [function index](Function Index) has more detail.
+Project is being developed incrementally on a needs basis. Common D2XX functions have been implemented. The [function index](Function-Index) has more detail.
 
 Releases occur infrequently mainly due to the fact the current functionality is sufficient for the authors needs. Things tend to get done when people ask questions. Creating an [issue](https://github.com/aushacker/yad2xx/issues) is the preferred way for you to ask a question.
 
