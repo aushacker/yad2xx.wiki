@@ -75,5 +75,5 @@ Dev 1:
 
 If this doesn't work then recheck the steps outlined above.
 
-If all else fails [issue](https://github.com/aushacker/yad2xx/issues).
+If all else fails create an [issue](https://github.com/aushacker/yad2xx/issues).
 
