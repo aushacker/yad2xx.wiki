@@ -10,8 +10,11 @@ sudo mkdir /opt/ftdi
 sudo mkdir /opt/ftdi/v1.4.8
 sudo ln -s /opt/ftdi/v1.4.8 /opt/ftdi/current
 cd ~/Downloads
-tar xfvz libftd2xx-x86_64-1.4.8.gz
+wget https://www.ftdichip.com/Drivers/D2XX/Linux/libftd2xx-x86_64-1.4.8.gz
+tar xfv libftd2xx-x86_64-1.4.8.gz
 sudo cp -r release/* /opt/ftdi/v1.4.8
+sudo cp release/build/libftd2xx.so.1.4.8 /usr/local/lib
+sudo ln -s /usr/local/lib/libftd2xx.so.1.4.8 /usr/local/lib/libftd2xx.so
 ~~~
 ## Install Tools
 Ubuntu 18.04.1 Desktop edition is missing a few tools required to build the project:
@@ -31,4 +34,3 @@ NB. You need to restart Ubuntu for this change to have effect.
 ~~~
 mvn
 ~~~
-
