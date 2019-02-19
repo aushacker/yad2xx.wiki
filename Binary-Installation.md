@@ -36,6 +36,11 @@ Copy libFTDIInterface.jnilib to /usr/lib/java.
 
 Apple have tightened up their operating system security and /usr/lib is no longer writable. Copy libFTDIInterface.jnilib to /Library/Java/Extensions.
 
+## Native Library - Linux (Ubuntu)
+
+    sudo mkdir /usr/lib/jni
+    sudo cp libFTDIInterface.so /usr/lib/jni
+
 ## JAR File
 
 From 0.3 onward there are two project JAR files. Project sample code runs from the command line and is based on Apache Commons CLI i.e. it uses another open source library. If you're not sure which JAR file to use then select the 'with-dependencies' version. This makes things easier as all the required classes are packaged in a single library.
