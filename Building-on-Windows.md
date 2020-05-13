@@ -7,14 +7,14 @@ To build YAD2XX from source on Windows 7/8 (and presumably 10) you need to insta
 ## Java Library
 
 Install the following software, parenthesised values have been tested:
-1 Java <s>7</s>8 (<s>1.7.0_67</s> 1.8.0_181)
+1. Java <s>7</s>8 (<s>1.7.0_67</s> 1.8.0_181)
 2. Maven 3 (<s>3.2.3</s> 3.5.4)
 3. Git client ()
-
-Update the Windows Environment Variables manually to include the install locations e.g:
-JAVA_HOME=c:\Program Files\Java\JDK1.8.0_181
-MAVEN_HOME=c:\apache\apache-maven-3.5.4
-PATH={existing PATH};%JAVA_HOME%\bin;%MAVEN_HOME%\bin;
+ 
+Update the Windows Environment Variables manually to include the install locations e.g:<br/>
+JAVA_HOME=c:\Program Files\Java\JDK1.8.0_181<br/>
+MAVEN_HOME=c:\apache\apache-maven-3.5.4<br/>
+PATH={existing PATH};%JAVA_HOME%\bin;%MAVEN_HOME%\bin;<br/>
 
 You can sanity check your setup from the Windows Command Line:
 1. "java -fullversion" -> outputs the Java version
