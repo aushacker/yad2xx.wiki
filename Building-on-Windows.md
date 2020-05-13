@@ -1,6 +1,6 @@
 Created 1 December 2014
 
-Updated 30 July 2018
+Updated 13 May 2020
 
 To build YAD2XX from source on Windows 7/8 (and presumably 10) you need to install and configure several tools to build the two modules, the Java Library (.jar file) and the Native Library (.dll).
 
