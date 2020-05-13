@@ -1,6 +1,6 @@
 1 December 2014 (orig. Yosemite)
 
-Updated 13 May 2016 (El Capitan)
+Updated 13 May 2016 (El Capitan)<br/>
 Updated 13 May 2020 (Catalina)
 
 To build yad2XX from source on OS X you need to install and configure several tools to build the two modules, the Java Library (.jar file) and the Native Library (.jnilib).
