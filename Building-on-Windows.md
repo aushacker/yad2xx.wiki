@@ -7,7 +7,7 @@ To build YAD2XX from source on Windows 7/8 (and presumably 10) you need to insta
 ## Java Library
 
 Install the following software, parenthesised values have been tested:
-1. Java <s>7</s>8 (<s>1.7.0_67</s> 1.8.0_181)
+1. Java <s>7</s> 8 (<s>1.7.0_67</s> 1.8.0_181)
 2. Maven 3 (<s>3.2.3</s> 3.5.4)
 3. Git client ()
  
