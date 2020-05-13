@@ -7,14 +7,14 @@ To build yad2XX from source on OS X you need to install and configure several to
 
 ## Java Library
 Install the following software, parenthesised values have been tested:
-1. Java 8 (1.8.0_92-b14 1.8.0_251-b08)
-2. Maven 3 (3.3.3 3.6.3)
-3. Xcode (7.3.1 11.4.1) (installs gcc and git client)
+1. Java 8 (1.8.0_92-b14, 1.8.0_251-b08)
+2. Maven 3 (3.3.3, 3.6.3)
+3. Xcode (7.3.1, 11.4.1) (installs gcc and git client)
 
-Update the shell PATH (Environment Variables) manually to include the install locations (~/.bash_profile) e.g:
+Update the shell PATH (Environment Variables) manually to include the install locations (~/.bash_profile) e.g:<br/>
 JAVA_HOME=\`/usr/libexec/java_home -v 1.8\`<br/>
 MAVEN_HOME=/usr/local/apache/apache-maven-3.6.3<br/>
-PATH=$PATH:$MAVEN_HOME/bin
+PATH=$PATH:$JAVA_HOME/bin:$MAVEN_HOME/bin
 
 You can sanity check your setup from the OS X Terminal:
 1. "java -fullversion" -> outputs the Java version you've configured
@@ -37,9 +37,9 @@ The Native library (.jnilib) needs a C compiler and the FTDI supplied driver fil
 Install:
 1. FTDI D2XX Driver (1.2.2)
 
-The install process for the FTDI driver is completely manual on macOS, follow the ReadMe.rtf.
+The install process for the FTDI driver is completely manual, follow the ReadMe.rtf.
 
-Once you've the driver files in /usr/local/include and /usr/local/lib are created the build should run to completion. The native interface library will be in yad2xx/yad2xxJnilib/target.
+Once the driver files in /usr/local/include and /usr/local/lib are created the build should run to completion. The native interface library will be in yad2xx/yad2xxJnilib/target.
 
 The Java native library needs to be copied where the JVM can find it. Execute:
 
