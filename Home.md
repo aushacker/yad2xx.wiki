@@ -18,7 +18,7 @@ Building from source on [Windows](Building-on-Windows), [OS X](Building-on-OS-X)
 Once you have the sample program ListDevices working you'll want to take your [first steps](First-Steps).
 
 ## Project Status
-Project is being developed incrementally on a needs basis. Common D2XX functions have been implemented. The [function index](Function-Index) has more detail.
+Project is being developed incrementally on a needs basis. Common D2XX functions have been implemented. The [function index](D2XX-Function-Index) has more detail.
 
 Releases occur infrequently mainly due to the fact the current functionality is sufficient for the authors needs. Things tend to get done when people ask questions. Creating an [issue](https://github.com/aushacker/yad2xx/issues) is the preferred way for you to ask a question.
 
