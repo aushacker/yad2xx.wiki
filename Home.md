@@ -22,6 +22,9 @@ Project is being developed incrementally on a needs basis. Common D2XX functions
 
 Releases occur infrequently mainly due to the fact the current functionality is sufficient for the authors needs. Things tend to get done when people ask questions. Creating an [issue](https://github.com/aushacker/yad2xx/issues) is the preferred way for you to ask a question.
 
+### 2.1 - May 2020
+1. Commence FT4222 support - [new functions](FT4222-Function-Index)
+
 ### 2.0 - February 2019
 1. Move to Github
 2. Add Linux support
