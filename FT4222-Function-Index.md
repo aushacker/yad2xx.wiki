@@ -17,7 +17,7 @@ FT4222_ChipReset | | FT4222Device.chipReset()
 ## SPI Master Functions
 Function Name | Since | Implemented By
 --------------------------|-------|---------------
-FT4222_SPIMaster_Init | 2.1 | FT4222Device.spiMasterInit()
+FT4222_SPIMaster_Init | | FT4222Device.spiMasterInit()
 FT4222_SPIMaster_SetLines | | FT4222Device.spiMasterSetLines()
 FT4222_SPIMaster_SingleRead | | FT4222Device.spiMasterSingleRead()
 FT4222_SPIMaster_SingleWrite | | FT4222Device.spiMasterSingleWrite()
