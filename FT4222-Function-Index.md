@@ -12,7 +12,7 @@ FT4222_SetInterruptTrigger | | FT4222Device.setInterruptTrigger()
 FT4222_GetMaxTransferSize | | FT4222Device.getMaxTransferSize()
 FT4222_SetEventNotification | | FT4222Device.setEventNotification()
 FT4222_GetVersion | | FT4222Device.getVersion()
-FT4222_ChipReset | | FT4222Device.chipReset()
+FT4222_ChipReset | 2.1 | FT4222Device.chipReset()
 
 ## SPI Master Functions
 Function Name | Since | Implemented By
