@@ -4,9 +4,9 @@ Functions provided by the FTDI LibFt4222 library and their yad2xx support status
 Function Name | Since | Implemented By
 --------------------------|-------|---------------
 FT4222_UnInitialize | 2.1 | FT4222Device.unInitialize()
-FT4222_SetClock |  | FT4222Device.setClock()
-FT4222_GetClock | | FT4222Device.getClock()
-FT4222_SetSuspendOut | | FT4222Device.setSuspendOut()
+FT4222_SetClock | 2.1 | FT4222Device.setClock()
+FT4222_GetClock | 2.1 | FT4222Device.getClock()
+FT4222_SetSuspendOut | 2.1 | FT4222Device.setSuspendOut()
 FT4222_SetWakeUpInterrupt | | FT4222Device.setWakeUpInterrupt()
 FT4222_SetInterruptTrigger | | FT4222Device.setInterruptTrigger()
 FT4222_GetMaxTransferSize | | FT4222Device.getMaxTransferSize()
