@@ -20,13 +20,14 @@ FT2232C/D/L              | 0x0403, 0x6010
 FT2232HL/Q               | 0x0403, 0x6010
 FT4232HL/Q               | 0x0403, 0x6011
 FT232HL/Q                | 0x0403, 0x6014
+FT4222HQ                 | 0x0403, 0x601C
 
 On OS X you can view the VID/PID settings for every attached USB device in the System Report (Apple Menu -> About This Mac).
 
-When a new USB device is attached OS X interrogates the device, a process known as USB device enumeration \[2\]. The information obtained is used to locate the corrected device driver for the device.
+When a new USB device is attached OS X interrogates the device, a process known as USB device enumeration \[2\]. The information obtained is used to locate the correct device driver for the device.
 
 ## Apple Serial Driver
-For OS X releases 10.9+ (Mavericks and above), Apple provide their own device driver. It is configured to match against all default FTDI VID/PID combinations (see above table). Devices matched by this driver operate as serial ports and are located in the filesystem under <tt>/dev/cu.usbserial-xxxxx</tt>. Devices configured this way can be operated using the POSIX communications API \[3\].
+For OS X releases 10.9+ (Mavericks and above), Apple provide their own device driver. It is configured to match against all default FTDI VID/PID combinations except the FT4222 (see above table). Devices matched by this driver operate as serial ports and are located in the filesystem under <tt>/dev/cu.usbserial-xxxxx</tt>. Devices configured this way can be operated using the POSIX communications API \[3\].
 
 Devices using the Apple driver cannot be operated using yad2xx. If you try to connect to one of these devices it will report already being open. You can disable the Apple Driver using the following command:
 <tt>sudo kextunload –b com.apple.driver.AppleUSBFTDI</tt>
@@ -53,7 +54,7 @@ Like the Apple driver, devices should be programmed using the POSIX communicatio
 ## FTDI D2XX Driver
 The [FTDI D2XX Driver](http://www.ftdichip.com/Drivers/D2XX.htm) is an optional installation. It allows the device to be used as a serial port. It also allows access to more advanced device modes such as bit bang, JTAG, I2C, SPI etc.
 
-Devices may experience driver clashes. This is based on the device VID/PID combo and the installed drivers. The default FTDI VID/PID settings will match the Apple driver (always) and the FTDI Serial driver (if installed). In either case the driver must be unloaded before the D2XX driver will work.
+Devices may experience driver clashes. This is based on the device VID/PID combo and the installed drivers. The default FTDI VID/PID settings will match the Apple driver (always) and the FTDI Serial driver (if installed). In either case the serial driver must be unloaded before the D2XX driver will work.
 
 ## Custom VID/PID
 It is possible to reprogram an FTDI devices VID/PID \[1\]. Changing to a VID/PID combo outside those configured for the Apple driver means the Apple driver will not match. Changing to a value outside those configured for the FTDI Serial driver means that driver will not match.
