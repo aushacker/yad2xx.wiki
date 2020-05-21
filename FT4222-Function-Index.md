@@ -7,11 +7,11 @@ FT4222_UnInitialize | 2.1 | FT4222Device.unInitialize()
 FT4222_SetClock | 2.1 | FT4222Device.setClock()
 FT4222_GetClock | 2.1 | FT4222Device.getClock()
 FT4222_SetSuspendOut | 2.1 | FT4222Device.setSuspendOut()
-FT4222_SetWakeUpInterrupt | | FT4222Device.setWakeUpInterrupt()
-FT4222_SetInterruptTrigger | | FT4222Device.setInterruptTrigger()
-FT4222_GetMaxTransferSize | | FT4222Device.getMaxTransferSize()
-FT4222_SetEventNotification | | FT4222Device.setEventNotification()
-FT4222_GetVersion | | FT4222Device.getVersion()
+FT4222_SetWakeUpInterrupt | 2.1 | FT4222Device.setWakeUpInterrupt()
+FT4222_SetInterruptTrigger | 2.1 | FT4222Device.setInterruptTrigger()
+FT4222_GetMaxTransferSize | 2.1 | FT4222Device.getMaxTransferSize()
+FT4222_SetEventNotification | | Not implemented, SPI slave specific
+FT4222_GetVersion | 2.1 | FT4222Device.getVersion()
 FT4222_ChipReset | 2.1 | FT4222Device.chipReset()
 
 ## SPI Master Functions
