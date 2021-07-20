@@ -39,7 +39,7 @@ locally you will need to configure the FTDI libraries manually.
 ## Native Libraries
 
 From the [FTDI website](https://www.ftdichip.com) download and install:
-1. FTDI D2XX Driver 
+1. FTDI D2XX Driver (1.4.24)
 1. FTDI FT4222 Driver (1.4.4.48)
 
 The install process for the FTDI drivers is completely manual, follow the ReadMe.rtf.
