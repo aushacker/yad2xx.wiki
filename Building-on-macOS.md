@@ -2,6 +2,7 @@
 
 Updated 13 May 2016 (El Capitan)<br/>
 Updated 13 May 2020 (Catalina)
+Updated 20 July 2021 (Catalina)
 
 To build yad2XX from source on OS X you need to install and configure several tools to build the two modules, the Java Library (.jar file) and the Native Library (.jnilib).
 
@@ -27,20 +28,22 @@ Checkout the source code and build:
 4. Navigate into the checked out project, e.g. "cd yad2xx"
 5. "mvn install"
 
-First time through this will take a while because Maven will download and cache its plugins. You should ultimately get a FAILURE attempting to build the native library but the top level and Java Library modules should indicate SUCCESS.
+First time through this will take a while because Maven will download and cache its plugins. You should ultimately get a SUCCESS.
 
-If other errors occur then first check the steps above. If it still fails then raise a ticket.
+If other errors occur then first check the steps above. If it still fails then open an issue.
 
-## Native Library
-The Native library (.jnilib) needs a C compiler and the FTDI supplied driver files for the D2XX library.
+NB. This process changed as part of GitHub migration. The FTDI C headers and libraries are now
+included in the repository. Maven builds should complete without any further steps. However, to run your own code
+locally you will need to configure the FTDI libraries manually.
+ 
+## Native Libraries
 
-Install:
-1. FTDI D2XX Driver (1.2.2)
+From the [FTDI website](https://www.ftdichip.com) download and install:
+1. FTDI D2XX Driver 
+1. FTDI FT4222 Driver (1.4.4.48)
 
-The install process for the FTDI driver is completely manual, follow the ReadMe.rtf.
+The install process for the FTDI drivers is completely manual, follow the ReadMe.rtf.
 
-Once the driver files in /usr/local/include and /usr/local/lib are created the build should run to completion. The native interface library will be in yad2xx/yad2xxJnilib/target.
-
-The Java native library needs to be copied where the JVM can find it. Execute:
+The yad2xx native library needs to be copied where the JVM can find it. Execute:
 
 "sudo cp libFTDIInterface.jnilib /Library/Java/Extensions"
