@@ -1,9 +1,10 @@
 # yad2xx
-Yet Another D2XX Interface. This project is a Java Native Interface (JNI) library that wraps the FTDI D2XX USB driver library. Currently it supports OS X 10.9+ (Mavericks and later) and Windows 7 and 8 64-bit platforms.
+Yet Another D2XX Interface. This project is a Java Native Interface (JNI) library that wraps the FTDI C language D2XX USB driver library. Currently it supports OS X 10.9+ (Mavericks and later), Linux and Windows 7/8/10 64-bit platforms.
 
-The project has two main  functional areas:
+The project has three main  functional areas:
 1. A Java language binding to the FTDI D2XX library functions
 2. A high level API for the MPSSE that simplifies SPI, I2C and JTAG interfaces
+3. A Java language binding to the FTDI Lib4222 library functions
 
 ## Getting Started
 
@@ -11,7 +12,7 @@ You must install the correct [FTDI D2XX driver](http://www.ftdichip.com/Drivers/
 
 OS X users need to understand their [device driver options](OS-X-Device-Drivers).
 
-Project configuration and source builds are managed by [Apache Maven](http://maven.apache.org/). Each platform (OS X, Windows) requires two items to be built, a common Java library (.jar) and a platform specific native module (.dll/.jnilib). These are available for download in the [files](https://sourceforge.net/projects/yad2xx/files/) area.
+Project configuration and source builds are managed by [Apache Maven](http://maven.apache.org/). Each platform (OS X, Linux, Windows) requires two items to be built, a common Java library (.jar) and a platform specific native module (.jnilib,.so,.dll). These are available for download as artefacts on the Actions tab.
 
 Building from source on [Windows](Building-on-Windows), [OS X](Building-on-macOS) or [Linux](Building-on-Linux) can be complicated. Inexperienced developers should consider [using the prebuilt binaries](Binary-Installation).
 
